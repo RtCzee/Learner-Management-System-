@@ -1,5 +1,6 @@
 const links = [
   { route: "/", label: "Home" },
+  { route: "/dashboard/", label: "Dashboard" },
   { route: "/login/", label: "Login" },
   { route: "/register/", label: "Register" },
   { route: "/forgot-password/", label: "Forgot Password" }

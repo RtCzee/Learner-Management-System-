@@ -5,11 +5,14 @@ Simple LMS starter built with HTML, CSS, and JavaScript.
 ## Routes
 
 - `/`
+- `/dashboard/`
 - `/login/`
 - `/register/`
 - `/forgot-password/`
 
 ## Included Components
+
+### Auth
 
 - `Navbar`
 - `AuthLayout`
@@ -17,6 +20,15 @@ Simple LMS starter built with HTML, CSS, and JavaScript.
 - `RegisterForm`
 - `ForgotPasswordForm`
 - `Google Login Button`
+
+### Dashboard
+
+- `Sidebar`
+- `Topbar`
+- `DashboardCards`
+- `CourseCard`
+- `NotificationCard`
+- `ProgressCard`
 
 ## Supabase Integration
 
